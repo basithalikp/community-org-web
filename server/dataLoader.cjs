@@ -1,8 +1,8 @@
-import fs from 'node:fs/promises';
-import { config } from './config.js';
-import { validateAndNormalizeData } from './validateData.js';
+const fs = require('node:fs/promises');
+const { config } = require('./config.cjs');
+const { validateAndNormalizeData } = require('./validateData.cjs');
 
-export class DataSourceError extends Error {
+class DataSourceError extends Error {
   constructor(message, statusCode = 502) {
     super(message);
     this.name = 'DataSourceError';
@@ -83,7 +83,7 @@ async function fetchRemoteJson(url) {
  * - Remote HTTPS URLs: simple in-memory TTL cache (CACHE_TTL_MS).
  *   Returns 502/503 if remote fetch fails or returns malformed JSON.
  */
-export async function loadSiteData() {
+async function loadSiteData() {
   const { type, target } = config.dataSource;
 
   if (type === 'local') {
@@ -114,7 +114,7 @@ export async function loadSiteData() {
   return inFlightRemotePromise;
 }
 
-export function getDataSourceStatus() {
+function getDataSourceStatus() {
   const { type } = config.dataSource;
   if (type === 'local') {
     return {
@@ -132,3 +132,5 @@ export function getDataSourceStatus() {
     lastLoadedAt: remoteCache.loadedAt,
   };
 }
+
+module.exports = { DataSourceError, loadSiteData, getDataSourceStatus };

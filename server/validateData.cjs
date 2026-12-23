@@ -5,7 +5,7 @@ const SAFE_WEB_PROTOCOLS = new Set(['https:', 'http:']);
  * `http:`, `https:`, and optionally `mailto:` / `tel:`.
  * Returns the trimmed string if valid, or `null` otherwise.
  */
-export function sanitizeUrl(value, { allowMailto = false, allowTel = false, allowRelative = true } = {}) {
+function sanitizeUrl(value, { allowMailto = false, allowTel = false, allowRelative = true } = {}) {
   if (typeof value !== 'string') return null;
   const trimmed = value.trim();
   if (!trimmed || trimmed === '#') return null;
@@ -302,7 +302,7 @@ function normalizeContacts(raw) {
 /**
  * Validates and normalizes the raw external JSON payload into a guaranteed safe structure.
  */
-export function validateAndNormalizeData(raw) {
+function validateAndNormalizeData(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
     throw new Error('External JSON root value must be a JSON object.');
   }
@@ -325,3 +325,5 @@ export function validateAndNormalizeData(raw) {
 
   return { data, warnings };
 }
+
+module.exports = { sanitizeUrl, validateAndNormalizeData };

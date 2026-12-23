@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "buoyant-goods-xtpdm",
+    "production": "buoyant-goods-xtpdm"
+  }
+}

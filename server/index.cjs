@@ -1,9 +1,9 @@
-import fs from 'node:fs';
-import path from 'node:path';
-import express from 'express';
-import { config, DIST_DIR } from './config.js';
-import { DataSourceError, getDataSourceStatus, loadSiteData } from './dataLoader.js';
-import { securityAndCorsHeaders } from './headers.js';
+const fs = require('node:fs');
+const path = require('node:path');
+const express = require('express');
+const { config, DIST_DIR } = require('./config.cjs');
+const { DataSourceError, getDataSourceStatus, loadSiteData } = require('./dataLoader.cjs');
+const { securityAndCorsHeaders } = require('./headers.cjs');
 
 const app = express();
 app.disable('x-powered-by');
@@ -170,4 +170,4 @@ app.listen(config.port, () => {
   );
 });
 
-export default app;
+module.exports = app;

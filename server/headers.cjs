@@ -1,11 +1,11 @@
-import { config } from './config.js';
+const { config } = require('./config.cjs');
 
 /**
  * Lightweight native security headers and optional CORS middleware.
  * Avoids extra dependencies and intentionally omits a restrictive CSP so
  * external image CDNs, hero videos, fonts, and registration iframes work cleanly.
  */
-export function securityAndCorsHeaders(req, res, next) {
+function securityAndCorsHeaders(req, res, next) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
@@ -28,3 +28,5 @@ export function securityAndCorsHeaders(req, res, next) {
 
   next();
 }
+
+module.exports = { securityAndCorsHeaders };

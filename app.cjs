@@ -1,11 +1,7 @@
 /**
- * Phusion Passenger (A2 Hosting cPanel) CommonJS Startup Bridge.
+ * Phusion Passenger / LiteSpeed (A2 Hosting cPanel) CommonJS Startup Entry.
  *
- * Some cPanel Phusion Passenger versions invoke the configured startup file
- * via CommonJS `require()`. This tiny bridge delegates cleanly to the ESM
- * Express server entry point (`./server/index.js`).
+ * Synchronously loads the CommonJS Express server so LiteSpeed's lsnode.js
+ * launcher works reliably without dynamic import().
  */
-import('./server/index.js').catch((err) => {
-  console.error('[passenger] Failed to start server:', err && err.message ? err.message : err);
-  process.exit(1);
-});
+module.exports = require('./server/index.cjs');

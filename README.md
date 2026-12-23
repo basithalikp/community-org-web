@@ -10,17 +10,17 @@ Designed specifically for effortless deployment on **A2 Hosting cPanel** using *
 
 ```text
 community-org-web/
-├── app.cjs                         # Phusion Passenger CommonJS bridge → ./server/index.js
+├── app.cjs                         # Phusion Passenger / LiteSpeed CommonJS entry → ./server/index.cjs
 ├── package.json                    # Sole prod dep: express; frontend tooling in devDependencies
 ├── .env.example                    # Environment variable template
 ├── data/
 │   └── site-data.example.json      # Generic replaceable sample data (local/remote schema)
 ├── server/
-│   ├── index.js                    # Express 5 API, static dist/ server, API 404, SPA fallback
-│   ├── config.js                   # Env parsing & defaults
-│   ├── dataLoader.js               # Local (fresh every read) & remote HTTPS (TTL cache) loader
-│   ├── validateData.js             # Zero-dependency schema normalizer & URL sanitizer
-│   └── headers.js                  # Native security headers & optional CORS helper
+│   ├── index.cjs                   # Express 5 API, static dist/ server, API 404, SPA fallback
+│   ├── config.cjs                  # Env parsing & defaults (preserves numeric or socket PORT)
+│   ├── dataLoader.cjs              # Local (fresh every read) & remote HTTPS (TTL cache) loader
+│   ├── validateData.cjs            # Zero-dependency schema normalizer & URL sanitizer
+│   └── headers.cjs                 # Native security headers & optional CORS helper
 ├── client/
 │   ├── index.html                  # Fonts (Space Grotesk + Inter) & semantic metadata
 │   ├── tsconfig.json
