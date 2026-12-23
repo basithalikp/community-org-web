@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none" role="img" aria-label="Sample Organization Charter Certificate">
+  <rect width="960" height="640" rx="20" fill="#121216"/>
+  <rect x="28" y="28" width="904" height="584" rx="14" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="44" y="44" width="872" height="552" rx="10" stroke="#27272A" stroke-width="1"/>
+  <circle cx="480" cy="140" r="34" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-width="1.5"/>
+  <path d="M467 148L480 124L493 148H467Z" stroke="#FAFAFA" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="480" y="220" text-anchor="middle" fill="#818CF8" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.24em">CERTIFICATE OF RECOGNITION</text>
+  <text x="480" y="286" text-anchor="middle" fill="#FAFAFA" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.02em">Sample Chapter Charter</text>
+  <text x="480" y="340" text-anchor="middle" fill="#A1A1AA" font-family="Inter, system-ui, sans-serif" font-size="18">This replaceable placeholder confirms active recognition of</text>
+  <text x="480" y="382" text-anchor="middle" fill="#E4E4E7" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="26" font-weight="600">Nova Community Collective</text>
+  <line x1="250" y1="450" x2="710" y2="450" stroke="#27272A" stroke-width="1.2"/>
+  <text x="330" y="492" text-anchor="middle" fill="#D4D4D8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500">Faculty Office (Placeholder)</text>
+  <text x="330" y="514" text-anchor="middle" fill="#71717A" font-family="Inter, system-ui, sans-serif" font-size="12">Chartering Authority</text>
+  <text x="630" y="492" text-anchor="middle" fill="#D4D4D8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500">ID: CH-0000-SAMPLE</text>
+  <text x="630" y="514" text-anchor="middle" fill="#71717A" font-family="Inter, system-ui, sans-serif" font-size="12">Replace via external JSON</text>
+</svg>
