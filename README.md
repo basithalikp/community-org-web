@@ -4,6 +4,17 @@ A lean, responsive, multi-page community / student organization website powered 
 
 Designed specifically for effortless deployment on **A2 Hosting cPanel** using **"Setup Node.js App" (Phusion Passenger)** with only **`express`** as a production runtime dependency.
 
+> [!IMPORTANT]
+> ## Contributor & AI Agent Rule: External JSON Only
+>
+> **Do not** hardcode, duplicate, or embed any organization content that belongs in the external JSON file (`site-data.json`) inside this website repository—including as raw files, static assets, JS/TS modules, HTML, or fallback constants.
+>
+> **This rule applies to both human contributors and AI coding agents.**
+>
+> - **Never** modify content that is meant to live in the external JSON source (branding, names, copy, hero text/video URLs, about paragraphs, vision/mission, benefits, navigation links, social links, events, team categories/members, contact persons, certificate URLs, or image URLs) inside `client/` or `server/`.
+> - **Never** add real organization data as a raw `.json` file (or `.js`/`.ts` data module) inside this repository. `data/site-data.example.json` is strictly a generic placeholder template for local development and schema reference.
+> - **Always** keep all dynamic content in the separate external JSON repository/URL configured via `DATA_SOURCE`. Code changes in this repository should only modify layout, components, theming, API logic, or the schema validator when the data contract itself changes.
+
 ---
 
 ## Project Structure
