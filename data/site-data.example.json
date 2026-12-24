@@ -1,0 +1,297 @@
+{
+  "_notice": "SAMPLE PLACEHOLDER DATA — Replace every value, name, email, phone, and media URL with your organization's real content. You can point DATA_SOURCE to any local path or HTTPS URL serving this JSON format without rebuilding the frontend.",
+  "siteConfig": {
+    "name": "Nova Community Collective",
+    "shortName": "NOVA",
+    "description": "A student and community collective dedicated to hands-on learning, open collaboration, workshops, and meaningful local impact.",
+    "year": 2026,
+    "logoUrl": "/logo-placeholder.svg",
+    "parentLogoUrl": "/parent-logo-placeholder.svg",
+    "parentOrgUrl": "https://example.org",
+    "parentOrgName": "Example Parent Institution",
+    "webAdminEmail": "webmaster@example.org",
+    "joinUrl": "https://example.org/join",
+    "whyJoinHeading": "Why Join Nova?",
+    "contactHeading": "Have a question or want to collaborate?",
+    "hero": {
+      "heading": "Where curious minds build",
+      "highlightedSubheading": "what comes next.",
+      "subheading": "Workshops, open labs, speaker nights, and collaborative projects hosted by members across campus and the wider community.",
+      "videoUrl": "https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_30fps.mp4",
+      "videoPosterUrl": "https://images.pexels.com/photos/31129059/pexels-photo-31129059.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "videoMimeType": "video/mp4"
+    },
+    "intro": {
+      "heading": "Built by learners, open to everyone.",
+      "body": "We bring together builders, designers, researchers, and organizers who learn best by making things side by side. Whether you are attending your first workshop or mentoring a project team, there is a place for you here."
+    },
+    "about": {
+      "heading": "About Our Collective",
+      "paragraphs": [
+        "Founded as an independent chapter under our parent institution, Nova Community Collective serves as a bridge between classroom theory and real-world collaborative work.",
+        "Every semester our member-led committees organize hands-on engineering labs, design critiques, community showcases, and candid conversations with practitioners across disciplines.",
+        "All content on this website is driven by a single external JSON source so chapter leads can publish events, update teams, and refresh announcements in seconds without touching application code."
+      ],
+      "certificateImageUrl": "/certificate-placeholder.svg",
+      "certificateAlt": "Sample Chapter Charter Certificate (Replace via external JSON)"
+    },
+    "vision": "To cultivate an inclusive, enduring community where people across backgrounds feel confident experimenting, sharing knowledge openly, and turning ambitious ideas into real impact.",
+    "mission": "To host accessible hands-on programs, mentor emerging organizers, publish open learning resources, and connect members with peers and practitioners who challenge them to grow."
+  },
+  "navLinks": [
+    { "id": "home", "label": "Home", "path": "/" },
+    { "id": "events", "label": "Events", "path": "/events" },
+    { "id": "team", "label": "Team", "path": "/team" },
+    { "id": "about", "label": "About", "path": "/about" }
+  ],
+  "socialLinks": [
+    { "id": "email", "platform": "email", "label": "Email", "url": "mailto:hello@example.org" },
+    { "id": "instagram", "platform": "instagram", "label": "Instagram", "url": "https://instagram.com/example" },
+    { "id": "linkedin", "platform": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com/company/example" },
+    { "id": "github", "platform": "github", "label": "GitHub", "url": "https://github.com/example" }
+  ],
+  "benefits": [
+    "Hands-on workshops led by peers and visiting practitioners—no prior experience required.",
+    "Direct access to collaborative build sprints, study groups, and open-source teams.",
+    "Mentorship pathways connecting newcomers with experienced leads and alumni.",
+    "Practical leadership experience organizing real events, talks, and community showcases.",
+    "A supportive network spanning engineering, design, research, and creative media.",
+    "Priority seats for annual summits, demo days, and partner field visits."
+  ],
+  "topHighlight": {
+    "id": "highlight-annual-summit",
+    "sectionTitle": "Top Highlight",
+    "title": "Annual Open Build Summit 2026",
+    "date": "November 14, 2026",
+    "description": "Over 240 members gathered for a full day of live project demos, lightning talks, and collaborative design sprints across four tracks.",
+    "coverImage": "https://images.pexels.com/photos/35335992/pexels-photo-35335992.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photos": [
+      "https://images.pexels.com/photos/35335992/pexels-photo-35335992.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31129059/pexels-photo-31129059.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/29708277/pexels-photo-29708277.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ]
+  },
+  "upcomingEvents": [
+    {
+      "id": "evt-web-architecture-lab",
+      "title": "Modern Web Systems Lab",
+      "date": "January 18, 2027",
+      "description": "A practical afternoon session covering lean REST APIs, static SPA bundles, and resilient deployment patterns on shared hosting.",
+      "image": "https://images.pexels.com/photos/7988241/pexels-photo-7988241.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/7988241/pexels-photo-7988241.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/7988754/pexels-photo-7988754.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ],
+      "registerUrl": "https://example.org/register/web-systems-lab"
+    },
+    {
+      "id": "evt-winter-sprint",
+      "title": "Winter Open Build Sprint",
+      "date": "February 06, 2027",
+      "description": "Form a small team and ship a useful open-source tool or community prototype in one focused Saturday sprint with mentor check-ins.",
+      "image": "https://images.pexels.com/photos/23496637/pexels-photo-23496637.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/23496637/pexels-photo-23496637.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/9432945/pexels-photo-9432945.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ],
+      "registerUrl": "https://example.org/register/winter-sprint"
+    },
+    {
+      "id": "evt-design-critique",
+      "title": "Interface & Motion Critique Night",
+      "date": "February 24, 2027",
+      "description": "Bring a work-in-progress portfolio, app flow, or poster for candid, constructive feedback on typography, contrast, and usability.",
+      "image": "https://images.pexels.com/photos/7212926/pexels-photo-7212926.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/7212926/pexels-photo-7212926.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ],
+      "registerUrl": "https://example.org/register/design-critique"
+    },
+    {
+      "id": "evt-lightning-talks",
+      "title": "Member Lightning Talks Vol. 9",
+      "date": "March 12, 2027",
+      "description": "Eight five-minute stories on side projects, research detours, and unexpected lessons learned along the way.",
+      "image": "https://images.pexels.com/photos/14612128/pexels-photo-14612128.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/14612128/pexels-photo-14612128.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/9275222/pexels-photo-9275222.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "evt-spring-open-house",
+      "title": "Spring Community Open House",
+      "date": "April 03, 2027",
+      "description": "Meet our committee leads, tour active project tables, and discover ways to contribute during the upcoming term.",
+      "image": "https://images.pexels.com/photos/7972949/pexels-photo-7972949.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/7972949/pexels-photo-7972949.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/7972959/pexels-photo-7972959.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ],
+      "registerUrl": "https://example.org/register/open-house"
+    }
+  ],
+  "pastEvents": [
+    {
+      "id": "past-autumn-symposium",
+      "title": "Autumn Builders Symposium",
+      "date": "October 19, 2026",
+      "description": "A keynote conversation and panel unpacking sustainable open-source governance, design systems, and student-led research.",
+      "image": "https://images.pexels.com/photos/9275222/pexels-photo-9275222.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/9275222/pexels-photo-9275222.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/29708277/pexels-photo-29708277.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35335992/pexels-photo-35335992.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "past-collab-bootcamp",
+      "title": "Collaborative Coding Bootcamp",
+      "date": "September 08, 2026",
+      "description": "Two evenings helping first-time contributors practice Git workflows, code review etiquette, and shipping their first pull request.",
+      "image": "https://images.pexels.com/photos/9431445/pexels-photo-9431445.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/9431445/pexels-photo-9431445.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/4623346/pexels-photo-4623346.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "past-campus-meetup",
+      "title": "Outdoor Study & Project Jam",
+      "date": "August 14, 2026",
+      "description": "An informal weekend gathering pairing mentorship coffee chats with open laptop debugging tables under the courtyard canopy.",
+      "image": "https://images.pexels.com/photos/16420344/pexels-photo-16420344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "photos": [
+        "https://images.pexels.com/photos/16420344/pexels-photo-16420344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/5234759/pexels-photo-5234759.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    }
+  ],
+  "teamCategories": [
+    { "id": "advisor", "name": "Faculty Advisor", "layoutHint": "spotlight" },
+    { "id": "leadership", "name": "Executive Committee", "layoutHint": "grid" },
+    { "id": "leads", "name": "Program & Tech Leads", "layoutHint": "grid" }
+  ],
+  "teamMembers": [
+    {
+      "id": "tm-advisor-1",
+      "name": "Dr. Maya Patel (Sample)",
+      "role": "Faculty Advisor",
+      "category": "Faculty Advisor",
+      "featured": true,
+      "image": "https://images.pexels.com/photos/30836937/pexels-photo-30836937.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example",
+        "website": "https://example.org"
+      }
+    },
+    {
+      "id": "tm-exec-1",
+      "name": "Jordan Rivera (Sample)",
+      "role": "Chapter Chair",
+      "category": "Executive Committee",
+      "featured": true,
+      "image": "https://images.pexels.com/photos/7625292/pexels-photo-7625292.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example",
+        "github": "https://github.com/example"
+      }
+    },
+    {
+      "id": "tm-exec-2",
+      "name": "Aisha Mensah (Sample)",
+      "role": "Vice Chair",
+      "category": "Executive Committee",
+      "featured": true,
+      "image": "https://images.pexels.com/photos/28428481/pexels-photo-28428481.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example",
+        "github": "https://github.com/example"
+      }
+    },
+    {
+      "id": "tm-exec-3",
+      "name": "Daniel Brooks (Sample)",
+      "role": "Secretary & Operations",
+      "category": "Executive Committee",
+      "featured": true,
+      "image": "https://images.pexels.com/photos/12437056/pexels-photo-12437056.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example"
+      }
+    },
+    {
+      "id": "tm-exec-4",
+      "name": "Hannah Lindholm (Sample)",
+      "role": "Treasurer",
+      "category": "Executive Committee",
+      "featured": false,
+      "image": "https://images.pexels.com/photos/16586552/pexels-photo-16586552.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example"
+      }
+    },
+    {
+      "id": "tm-lead-1",
+      "name": "Samir Nair (Sample)",
+      "role": "Web Systems Lead",
+      "category": "Program & Tech Leads",
+      "featured": true,
+      "image": "https://images.pexels.com/photos/28426642/pexels-photo-28426642.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "github": "https://github.com/example",
+        "website": "https://example.org"
+      }
+    },
+    {
+      "id": "tm-lead-2",
+      "name": "Elena Torres (Sample)",
+      "role": "Design & Media Lead",
+      "category": "Program & Tech Leads",
+      "featured": true,
+      "image": "https://images.pexels.com/photos/36177188/pexels-photo-36177188.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example",
+        "website": "https://example.org"
+      }
+    },
+    {
+      "id": "tm-lead-3",
+      "name": "Noah Chen (Sample)",
+      "role": "Events Coordinator",
+      "category": "Program & Tech Leads",
+      "featured": false,
+      "image": "https://images.pexels.com/photos/29856511/pexels-photo-29856511.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "socials": {
+        "linkedin": "https://linkedin.com/in/example",
+        "github": "https://github.com/example"
+      }
+    }
+  ],
+  "contactPersons": [
+    {
+      "id": "cp-chair",
+      "name": "Jordan Rivera (Sample)",
+      "role": "General & Partnerships",
+      "contactType": "email",
+      "contactValue": "chair@example.org",
+      "label": "Send Email"
+    },
+    {
+      "id": "cp-events",
+      "name": "Noah Chen (Sample)",
+      "role": "Events & Registrations",
+      "contactType": "whatsapp",
+      "contactValue": "+15550100199",
+      "label": "Message on WhatsApp"
+    },
+    {
+      "id": "cp-membership",
+      "name": "Aisha Mensah (Sample)",
+      "role": "Membership Inquiries",
+      "contactType": "phone",
+      "contactValue": "+15550100142",
+      "label": "Call Coordinator"
+    }
+  ]
+}
